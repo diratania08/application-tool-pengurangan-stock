@@ -1,0 +1,13 @@
+[
+  {
+    "title": "Datasource Configuration",
+    "properties": [
+      {
+        "name": "Status",
+        "label": "Status",
+        "type": "textfield",
+        "required": "true"
+      }
+    ]
+  }
+]
